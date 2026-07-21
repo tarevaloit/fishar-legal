@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminar tu cuenta — FishAr</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f7f9f7;
+      color: #1a1a1a;
+      line-height: 1.6;
+      padding: 0 16px 64px;
+    }
+
+    header {
+      background: #1a5c2a;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 -16px 40px;
+    }
+    header .logo-circle {
+      width: 40px; height: 40px;
+      background: #fff;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+    }
+    header .app-name {
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+    }
+    header .app-name span { font-weight: 400; opacity: .80; }
+
+    .container { max-width: 720px; margin: 0 auto; }
+
+    .meta {
+      font-size: 13px;
+      color: #6b7c6b;
+      margin-bottom: 32px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #dde8dd;
+    }
+
+    h1 {
+      font-size: clamp(22px, 4vw, 30px);
+      font-weight: 800;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+      line-height: 1.2;
+      letter-spacing: -0.5px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #1a5c2a;
+      margin: 32px 0 8px;
+    }
+
+    p { margin-bottom: 14px; font-size: 15px; color: #2e3d2e; }
+
+    ol, ul { margin: 8px 0 14px 0; padding-left: 0; list-style: none; }
+    ol li, ul li {
+      position: relative;
+      padding-left: 28px;
+      font-size: 15px;
+      color: #2e3d2e;
+      margin-bottom: 8px;
+    }
+    ol { counter-reset: step; }
+    ol li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0; top: 1px;
+      width: 20px; height: 20px;
+      background: #1a5c2a;
+      color: #fff;
+      border-radius: 50%;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 6px; top: 9px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #1a5c2a;
+    }
+
+    a { color: #1a5c2a; text-decoration: none; border-bottom: 1px solid #a8d5a8; }
+    a:hover { border-bottom-color: #1a5c2a; }
+
+    .note {
+      background: #eef5ef;
+      border: 1px solid #dde8dd;
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 14px;
+      color: #2e3d2e;
+      margin: 16px 0;
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid #dde8dd;
+      font-size: 13px;
+      color: #6b7c6b;
+      text-align: center;
+    }
+    footer a { color: #1a5c2a; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-circle">🎣</div>
+  <div class="app-name"><span>Fish</span>Ar</div>
+</header>
+
+<div class="container">
+
+  <h1>Eliminar tu cuenta de FishAr</h1>
+  <p class="meta">Última actualización: 7 de junio de 2026</p>
+
+  <p>Podés eliminar tu cuenta de FishAr y todos tus datos asociados en cualquier momento. Tenés dos formas de hacerlo.</p>
+
+  <h2>Opción 1 — Desde la app (recomendado)</h2>
+  <ol>
+    <li>Abrí la app <strong>FishAr</strong> e iniciá sesión.</li>
+    <li>Tocá tu <strong>foto de perfil</strong> (arriba a la derecha) para abrir el menú.</li>
+    <li>Entrá en <strong>Configuración</strong>.</li>
+    <li>En "Zona de peligro", tocá <strong>Eliminar cuenta</strong>.</li>
+    <li>Confirmá los avisos (vas a tener que escribir "ELIMINAR"). La eliminación es inmediata y permanente.</li>
+  </ol>
+
+  <h2>Opción 2 — Por correo</h2>
+  <p>Si no tenés acceso a la app, escribinos a <a href="mailto:bytoapps@gmail.com">bytoapps@gmail.com</a> <strong>desde la dirección de correo asociada a tu cuenta</strong>, con el asunto "Eliminar mi cuenta". Procesaremos la solicitud dentro de los <strong>30 días</strong>.</p>
+
+  <h2>Qué datos se eliminan</h2>
+  <p>Al eliminar tu cuenta se borran de forma permanente:</p>
+  <ul>
+    <li>Tu perfil (nombre de usuario, nombre, foto y descripción).</li>
+    <li>Tus publicaciones y las fotos asociadas.</li>
+    <li>Tus comentarios y "me gusta".</li>
+    <li>Tus relaciones de seguidores y seguidos.</li>
+  </ul>
+  <div class="note">
+    La eliminación es <strong>permanente y no se puede deshacer</strong>. Solo podríamos conservar información mínima si una obligación legal lo exige.
+  </div>
+
+  <h2>Contacto</h2>
+  <p>Ante cualquier duda sobre la eliminación de tu cuenta o de tus datos, escribinos a <a href="mailto:bytoapps@gmail.com">bytoapps@gmail.com</a>.</p>
+
+  <footer>
+    &copy; 2026 Tobias Nicolas Arevalo · FishAr ·
+    <a href="privacidad.html">Política de Privacidad</a> ·
+    <a href="terminos.html">Términos</a>
+  </footer>
+
+</div>
+</body>
+</html>
